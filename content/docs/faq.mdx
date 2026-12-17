@@ -87,6 +87,14 @@ Yes. 0.5.0 added Kiro, Warp, DeepSeek, Kimi, and OpenRouter; 0.6.0 added OpenCod
 
 No. UsageNow currently focuses on macOS.
 
+### Why do API costs differ from the estimate?
+
+[OpenAI API](/providers/openai-api) and [Anthropic API](/providers/anthropic-api) show organization reports for UTC calendar days. These can include other people and devices. Local estimates use the token activity recorded on this Mac and the bundled model rates. The two amounts can overlap.
+
+### Can I hide account names during a presentation?
+
+Turn on [Privacy Mode](/settings#privacy-mode) using the eye in the popover. Check existing widgets and delivered notifications before sharing your screen.
+
 ### Is there a command-line tool?
 
 Yes, since 1.0.0. Choose **Settings › General › Install CLI**, then run `usagenow status` or `usagenow status --json`. It reads only the safe snapshot; it never starts providers, accesses their credentials or sends network requests. See [Command Line](/cli).

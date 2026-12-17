@@ -7,13 +7,17 @@ description: Download UsageNow, update an existing installation, or build it fro
 
 <Requirements />
 
-UsageNow reads data from the AI coding tools you already use, so install and sign in to at least one of them first. You can add or remove providers at any time.
+Choose a [supported provider](/providers). UsageNow can read local activity or connect to an API account that you set up in Settings.
 
 ## Download
 
 UsageNow runs on both Apple silicon and Intel Macs. See the [latest release notes](https://github.com/usagenow/usagenow/releases/latest) for the current version and what changed.
 
 Download UsageNow from [usagenow.com](https://usagenow.com) — the button gives you [usagenow.dmg](https://usagenow.com/download/usagenow.dmg), always the current release — or pick a specific version from the [releases page](https://github.com/usagenow/usagenow/releases). Open the image and drag UsageNow to Applications. The app is signed with a Developer ID and notarized by Apple, so it opens without a Gatekeeper warning.
+
+To verify your download, run `shasum -a 256` followed by the path to the disk image. Compare the result with the checksum for the same version.
+
+<DownloadChecksum />
 
 UsageNow lives in the menu bar and has no Dock icon. Click its symbol to open the popover, and continue with [Getting Started](/getting-started).
 

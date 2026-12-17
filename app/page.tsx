@@ -16,7 +16,7 @@ const entryPoints = [
   {
     title: "Configure providers",
     href: "/providers",
-    text: "Turn Codex and Claude Code on or off, and see what each one reports.",
+    text: "Choose local tools or connect an API account and see which readings each provides.",
   },
   {
     title: "Understand usage limits",
@@ -26,9 +26,10 @@ const entryPoints = [
 ];
 
 const facts = [
+  { term: "Version", value: release.version },
   { term: "Platform", value: `${release.minimumMacOS} or later` },
-  { term: "Providers", value: "Codex, Claude Code, Gemini CLI, Antigravity, Kiro, Warp, OpenCode, Qoder, Qwen Code, Cline, Grok Build, and API accounts" },
-  { term: "Surfaces", value: "Menu bar, desktop widget" },
+  { term: "Providers", value: "26 providers, including Codex, Claude Code, Mistral Vibe, OpenAI API and Anthropic API" },
+  { term: "Surfaces", value: "Menu bar, Overview, widgets, Apple Shortcuts and CLI" },
   { term: "License", value: "MIT" },
 ];
 

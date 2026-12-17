@@ -11,7 +11,18 @@ By default, the menu bar item shows only the UsageNow symbol. It can also show o
 
 ### Separate provider icons
 
-In **Settings › Menu Bar › Menu bar icons**, choose **Provider icons**. Select up to four enabled provider/accounts and reorder them with the arrows. Each gets a separate monochrome icon and the percentage for its most critical current window, following Remaining/Used.
+In **Settings › Menu Bar › Menu bar icons**, choose **Provider icons**. Select up to four enabled accounts and reorder them with the arrows. In 1.3.0 you can choose a display for each account independently.
+
+| Display | What appears next to the icon |
+| --- | --- |
+| Automatic | The most critical available limit, whichever has the least left. |
+| 5-hour | The five-hour percentage. |
+| Weekly | The weekly percentage. |
+| 5h + weekly | Both percentages, with the five-hour value first. |
+| Time until reset | A countdown for the most critical window with a known future reset. |
+| Icon only | Just the provider mark. |
+
+Percentages follow your **Remaining** or **Used** preference. A dash means the requested value is unavailable. For example, **— · 62%** means only the weekly figure is known. Organization cost reports have no usage limit. Choose **Icon only** for these accounts.
 
 Clicking an icon opens that account first in the shared popover. Settings, Overview and the global shortcut remain available. A clock marks cached stale data; after a window resets, its old percentage becomes unknown.
 
@@ -25,7 +36,7 @@ Click the menu bar item to open the popover.
 
 From top to bottom, it contains:
 
-- **Header** — Refresh, Settings, the account-set picker and Overview.
+- **Header** — Refresh, Settings, the account-set picker, Overview and the [Privacy Mode](/settings#privacy-mode) eye button.
 - **Provider sections** — one for each enabled provider that’s installed on your Mac.
 - **Footer** — when UsageNow last refreshed, and **Quit**.
 

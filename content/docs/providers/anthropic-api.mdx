@@ -1,0 +1,22 @@
+---
+title: Anthropic API
+description: Check reported spending for Messages, Message Batches and Managed Agents using a dedicated organization key.
+---
+
+Use **Anthropic API** in UsageNow 1.3.0 or later for organization API spending. [Claude Code](/providers/claude-code) remains a separate connection for subscription limits and local sessions.
+
+## Connect
+
+1. Use a Claude Enterprise organization key restricted to `read:analytics` when available. The other supported option is a dedicated [Console Admin key](https://platform.claude.com/settings/admin-keys). Only use a key your organization authorizes.
+2. Open **Settings › Providers**, enable **Anthropic API** and choose **Connect**.
+3. Enter the key and choose **Check and Save**. UsageNow checks the cost report before saving the key in this Mac’s Keychain.
+
+An ordinary model API key and a Claude Code sign-in cannot authorize this report. Admin keys have broader permissions. UsageNow only reads the [organization cost report](https://platform.claude.com/docs/en/manage-claude/usage-cost-analytics-api) from `api.anthropic.com`. Turning off the connection removes its stored key.
+
+## Read the amounts
+
+The popover shows available totals for today and this month. [Overview](/overview) shows the selected period. The beta report covers Messages, Message Batches and Managed Agents, after discounts and before credits. This amount can differ from the final invoice.
+
+UsageNow requests daily USD totals for the last 31 calendar days, including today, in UTC. It requests no breakdown by user, project, key or model. Delayed or missing reports may leave a period without an amount.
+
+[Budget alerts](/settings#balance-and-budgets) use reported costs. Local token estimates stay separate. The connection has no percentage limit and contributes no rows to the widget or command line.

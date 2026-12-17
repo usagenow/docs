@@ -16,11 +16,21 @@ export function DistributionChannels() {
   );
 }
 
+export function DownloadChecksum() {
+  return (
+    <p>
+      SHA-256 for <strong>UsageNow-{release.version}.dmg</strong>
+      <br />
+      <code style={{ overflowWrap: "anywhere", whiteSpace: "normal" }}>{release.sha256}</code>
+    </p>
+  );
+}
+
 export function Requirements() {
   return (
     <ul>
       <li>{release.minimumMacOS} or later</li>
-      <li>A Mac with Codex, Claude Code, or both installed and signed in</li>
+      <li>At least one supported local tool or provider account to track</li>
     </ul>
   );
 }

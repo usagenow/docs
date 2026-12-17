@@ -1,0 +1,24 @@
+---
+title: Apple Shortcuts
+description: Use five UsageNow actions to check remaining usage, get a reset time, switch account sets, open Overview or refresh usage.
+---
+
+Open UsageNow 1.3.0 or later and complete setup. In Apple’s **Shortcuts** app, create a shortcut and search for **UsageNow**. Add an action, choose its settings and run the shortcut.
+
+## Available actions
+
+| Action | Result |
+| --- | --- |
+| Get remaining usage | A number from 0 to 100 for the selected limit. A result of 25 means 25% remains, even if the menu bar shows usage spent. |
+| Get reset time | The date and time of the selected limit’s next reset. |
+| Switch account set | Applies your existing account set to the popover, Overview and widgets that follow the active set. |
+| Open Overview | Opens the [Overview window](/overview). |
+| Refresh usage | Requests the same refresh as the button in UsageNow. Provider cooldowns still apply. |
+
+## Check a limit
+
+Choose a provider and account, then **Automatic**, **5-hour** or **Weekly**. Automatic selects the most critical available limit. To display the answer, add Apple’s **Show Result** action after **Get remaining usage**.
+
+The two reading actions use the latest available data. If it is stale or the limit has reset, the action reports an error. Try **Refresh usage** and check again. Spending-only accounts have no quota to return.
+
+If a saved account or set was removed, choose another one in the shortcut. UsageNow keeps selections tied to the original account, even when it is renamed.

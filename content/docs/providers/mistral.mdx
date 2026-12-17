@@ -1,0 +1,16 @@
+---
+title: Mistral Vibe
+description: Track local Vibe Code sessions, tokens, models and estimated API costs.
+---
+
+Open **Settings › Providers**, enable **Mistral Vibe** and run a Vibe Code CLI session. Refresh UsageNow after the session has recorded usage. This reader has been available since 1.2.0 and needs no API key.
+
+## How activity is counted
+
+UsageNow reads session metadata, including token totals, cached tokens and the saved model. The menu bar and [Overview](/overview) group each session’s cumulative activity under its start date. If you switched models during a session, the totals follow the model saved with that session.
+
+Cost estimates use the bundled rates for known models. This integration has no subscription quota or organization billing report.
+
+## If activity is missing
+
+Check that [session logging](https://docs.mistral.ai/vibe/code/cli/configuration-reference) is enabled. UsageNow looks under `~/.vibe/logs/session` by default. For custom paths, the app reads `VIBE_HOME` and `VIBE_SESSION_LOGGING__SAVE_DIR` from its own environment. Use an absolute path or one beginning with `~/`. A variable set only in a terminal session might be unavailable to an app opened from Finder.

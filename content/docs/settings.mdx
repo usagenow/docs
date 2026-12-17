@@ -70,6 +70,7 @@ Choose which services UsageNow displays and monitors.
 - **Available** — all [supported providers](/providers). Local tools start on; explicit connections start off. Drag a row, or use **Move Up** / **Move Down**, to set the popover and widget order.
 - **Connect** — Cursor, GitHub Copilot, Perplexity, ElevenLabs, and Z.ai. Use **Check and Save** to verify a key, token, or session before storing it. Cursor and Perplexity also offer isolated **Sign In**. See [Connect a provider](/providers/connections).
 - **API key** — DeepSeek, Kimi, OpenRouter, Ollama Cloud, and global MiniMax M Plan. Keys are also checked before saving. Turning off an explicit-connection provider deletes the credentials you saved in UsageNow, not the service's own sign-in.
+- **Organization spending** — [OpenAI API](/providers/openai-api) and [Anthropic API](/providers/anthropic-api) require a separate organization key. Their reports show costs in USD.
 - **Experimental** — Cursor, Copilot, Perplexity, Z.ai, and Ollama Cloud use undocumented usage sources. The optional Claude usage-limits setting is experimental too. [JetBrains AI](/providers/jetbrains) reads internal local quota formats and still needs active-subscription validation.
 - **Accounts** — Codex, Claude Code, and explicit connections support **Add Account…**. Each has its own usage and credential where applicable. Cursor and Copilot are no longer Coming soon in 0.8.0.
 
@@ -99,7 +100,7 @@ Widgets with no explicit selection follow the active set. Personalized widgets r
 
 ## Menu Bar
 
-Choose **UsageNow icon** for the original single-item display, or **Provider icons** for up to four separate provider/account icons. Select and reorder them in this tab. Each shows its most critical current window. An empty or unavailable selection falls back to the UsageNow icon; see [separate provider icons](/menu-bar#separate-provider-icons).
+Choose **UsageNow icon** for the original single-item display, or **Provider icons** for up to four separate provider/account icons. Reorder the accounts and choose a [display for each icon](/menu-bar#separate-provider-icons). You can show the most critical limit, one or both percentages, a countdown or the icon alone. The UsageNow icon returns if your selection is empty or unavailable.
 
 
 In **UsageNow icon** mode, **Display** chooses what appears next to the symbol in the menu bar:
@@ -151,13 +152,19 @@ Alerts never block requests or spending. Stale, failed and future readings do no
 
 ## Privacy
 
+### Privacy Mode
+
+Use the eye button in the menu bar popover or turn on **Privacy Mode** here before sharing your screen. UsageNow hides account and set names, plans, balances, credit amounts and spending. Percentages and reset times stay visible. Settings that could reveal private details are hidden.
+
+New alerts pause and pending notifications are withdrawn. Previously delivered notifications remain visible. macOS may take time to redraw a widget, so check your screen before sharing. Turn the mode off to see the original readings again. Your connections and local history stay intact.
+
 ### Share anonymous usage analytics
 
 Optional, and off by default. When on, UsageNow may share basic app usage and device information to help improve the app. It never includes prompts, tokens, project names, files, credentials, or coding activity. See [Telemetry](/telemetry) for exactly what could be sent.
 
 ## About
 
-Shows the UsageNow version and build number, links to [usagenow.com](https://usagenow.com) and [@UsageNow](https://x.com/UsageNow) on X, **What's New…**, **Open Source Licenses…**, and **Report a Problem…**.
+Shows the UsageNow version and build number, links to [usagenow.com](https://usagenow.com) and [@UsageNow](https://x.com/UsageNow) on X, **What's New…**, **Donate via PayPal**, **Open Source Licenses…** and **Report a Problem…**.
 
 ### What's New
 
@@ -173,6 +180,6 @@ Builds a report of what UsageNow sees and shows all of it before anything leaves
 - your UsageNow settings
 - for each enabled provider and added account: its status, limits, today's totals, how many of the last 30 days had activity, and the last refresh error — accounts are numbered, not named
 
-It never includes names, emails, file paths, API keys, tokens, or prompts. Error messages are cleaned before they're included: your home folder becomes `~`, and email addresses and anything shaped like a key are masked. Times are relative, such as "5m ago".
+The report uses fixed error categories and relative times. It excludes raw error messages, account names, emails, file paths, API keys, tokens and prompts.
 
-From there, choose **Copy**, **Email…**, or **Open GitHub Issue…**. Email and GitHub open with the report filled in; UsageNow sends nothing itself.
+Choose **Copy** to select what to share, **Email…** to review a draft or **Open GitHub Issue…** to open a blank issue. The report is never included in the GitHub URL. You decide what to send.

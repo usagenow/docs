@@ -4,7 +4,7 @@ import type { ComponentProps, ReactNode } from "react";
 import { ArrowRightIcon } from "@/components/ui/icons";
 import { Callout } from "./callout";
 import { Pre } from "./code-block";
-import { DistributionChannels, Requirements } from "./release-status";
+import { DistributionChannels, DownloadChecksum, Requirements } from "./release-status";
 import { Screenshot } from "./screenshot";
 
 function Anchor({ href = "", children, ...props }: ComponentProps<"a">) {
@@ -107,6 +107,7 @@ export const mdxComponents: MDXComponents = {
   Card,
   Path,
   DistributionChannels,
+  DownloadChecksum,
   Requirements,
   Screenshot,
 };

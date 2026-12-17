@@ -3,7 +3,11 @@ title: Privacy
 description: What UsageNow reads, what it keeps, and what never leaves your Mac.
 ---
 
-UsageNow is local-first. Your usage data stays on your Mac unless a request to the provider is needed to get your current limits.
+UsageNow processes activity on your Mac. When a connected provider supplies balances, limits or organization costs, the app requests those readings directly from the provider.
+
+## Privacy Mode
+
+Before screen sharing, use the eye in the popover or open [Settings › Privacy](/settings#privacy-mode). Check existing widgets and delivered notifications before sharing. macOS can keep older content on screen while widgets refresh.
 
 ## What UsageNow never sends to UsageNow servers
 
@@ -46,6 +50,8 @@ UsageNow reads only what it needs to show your usage, and only for [providers yo
 - **Cline** — each API request's time, model, token counts, and the cost Cline recorded, from the tasks its editor extension saves and the sessions its CLI saves. The request Cline stored beside those numbers passes through memory and is never kept or logged; prompts, replies, and Cline's keys are never read. [Details](/providers/cline)
 - **Grok Build** — each finished turn's time, models, token counts, model calls, and the cost xAI reported, from the session logs in `~/.grok/sessions`. Prompts, replies, tool calls, and the turn's result text are never decoded. [Details](/providers/grok-build)
 
+- **Mistral Vibe** — totals, model and start time from local CLI session metadata.
+- **OpenAI API and Anthropic API** — organization cost reports for connections you enable. The app keeps billing rows out of the shared widget and CLI snapshot and out of telemetry.
 - **Windsurf** — only the cached plan in its read-only local database, never its credential entries. [Details](/providers/windsurf)
 - **JetBrains AI** — quota percentages and explicit refill times from the selected IDE's XML cache or a newer quota event in that IDE's log. No credentials, account identifiers, prompts, or conversation fields are retained. [Details](/providers/jetbrains)
 - **Antigravity** — the IDE's loopback usage summary, or its official CLI's read-only usage report. The CLI owns its authentication; UsageNow never reads Google credentials. [Details](/providers/antigravity)
@@ -65,6 +71,8 @@ UsageNow itself makes network requests only in these cases:
 | --- | --- | --- |
 | Claude usage limits | Only if you turn on the experimental setting | `api.anthropic.com` |
 | Anonymous analytics | Only if you opt in, and only in a build with an analytics endpoint | UsageNow |
+| OpenAI organization costs | When you check or use an OpenAI API billing connection | `api.openai.com` |
+| Anthropic organization costs | When you check or use an Anthropic API billing connection | `api.anthropic.com` |
 | DeepSeek balance | Only after you add a DeepSeek API key | `api.deepseek.com` |
 | Kimi balance | Only after you add a Kimi API key | `api.moonshot.ai` |
 | OpenRouter spending | Only after you add an OpenRouter API key | `openrouter.ai` |
@@ -112,7 +120,7 @@ The keyboard shortcut uses the system's hot key API, which needs no Accessibilit
 
 ## Report a Problem
 
-**Settings › About › Report a Problem** builds a report of what UsageNow sees — versions, screen sizes, settings, and each provider's status and limits — and shows all of it first. UsageNow doesn't send it: it opens a GitHub issue or an email with the report filled in, for you to send or not. It never includes names, emails, file paths, keys, tokens, or prompts. See [Settings](/settings#report-a-problem).
+**Settings › About › Report a Problem** previews a local diagnostic report. You can copy it, review an email draft or open a blank GitHub issue. GitHub receives no report data in the URL. The report uses fixed error categories and omits raw messages, names, emails, paths, credentials and prompts.
 
 ## Logs
 

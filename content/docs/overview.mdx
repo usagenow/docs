@@ -3,7 +3,7 @@ title: Overview
 description: Compare local activity for today, seven days, or thirty days across your enabled accounts.
 ---
 
-Available in **1.1.0**. Open the menu bar popover and choose **Overview**.
+Open the menu bar popover and choose **Overview**, or use the [Open Overview shortcut](/shortcuts).
 
 ## Choose a period and account
 
@@ -11,9 +11,17 @@ Use **Today**, **7 days**, or **30 days** in the toolbar. Filter by provider, ch
 
 Each account keeps its own card and units. Tokens, requests, credits, characters, reported spending and API-price estimates are not combined into a fictional shared allowance.
 
+## Compare activity
+
+Choose **7 days** to compare the seven calendar days ending today with the preceding seven. Today can still be in progress. A percentage change appears only when both weeks have complete readings and the earlier total is above zero.
+
+The daily average uses days with recorded values. The busiest day and top model follow the selected period when that information is available. Choose **30 days** to explore individual dates in the activity calendar.
+
 ## Local history
 
 History and model totals reuse the session data already read on this Mac. Other devices are not included. Missing or deleted sessions leave incomplete history; UsageNow does not reconstruct it or turn unknown activity into zero.
+
+[OpenAI API](/providers/openai-api) and [Anthropic API](/providers/anthropic-api) provide daily organization spend in USD for the selected period. Reports use UTC. The local activity calendar follows your Mac’s time zone, so dates can differ near midnight.
 
 The provider's current reported balance and daily/monthly spending remain separately labeled. They are not a historical billing ledger. Changing the period does not invent spending for a provider that reports only a current balance.
 
@@ -25,4 +33,4 @@ The provider's current reported balance and daily/monthly spending remain separa
 
 ## Privacy
 
-Overview reuses the app's existing readers and in-memory numeric aggregates. Opening it does not create another provider runtime or send account, model or usage data to UsageNow telemetry.
+Overview reuses the app's existing readers and in-memory numeric aggregates. UsageNow telemetry excludes accounts, models, costs and usage data. Enable [Privacy Mode](/settings#privacy-mode) to hide names, plans and monetary amounts during a presentation.

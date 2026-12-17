@@ -17,6 +17,8 @@ Usage data stays on your Mac. Nothing UsageNow reads from other tools — `~/.co
 - **Kiro and Warp** — UsageNow reads no credential for either. Kiro's limits come from its own log and Warp's activity from its local database, opened read-only.
 - **Qwen Code, Cline, and Grok Build** — UsageNow reads no credential for any of them: not Qwen Code's `oauth_creds.json`, not Cline's `secrets.json` or the editor's secret storage, and not Grok Build's sign-in. Only the numbers described in [Privacy](/privacy#what-usagenow-reads) are decoded.
 - **OpenCode and Qoder** — UsageNow reads no credential for either. OpenCode's database is opened read-only, and SQLite hands over only each answer's time, model, and token counts. Qoder's transcripts are read for each answer's time, identifier, and credits; its sign-in files are never opened.
+- **Organization billing** — [OpenAI API](/providers/openai-api) and [Anthropic API](/providers/anthropic-api) use dedicated keys for read-only cost queries. Admin keys can have much broader privileges outside UsageNow. Restrict access where possible and revoke unused keys in the provider console.
+- **Mistral Vibe** — the app reads local session metadata without requesting a key.
 - **Windsurf** — only the cached plan is selected from its read-only database, never credential entries.
 - **JetBrains AI** — bounded local quota XML and log reads only. No credentials, Keychain access, sign-in, or JetBrains network client. Unknown local formats remain unavailable; active-subscription validation is pending.
 - **Antigravity** — the IDE's loopback server or the official CLI's fixed read-only usage report. The CLI authenticates itself; UsageNow never extracts credentials, impersonates client headers, or starts an agent turn.
@@ -64,7 +66,7 @@ The keyboard shortcut uses the system's hot key API, which needs no Accessibilit
 
 ## Report a Problem
 
-**Settings › About › Report a Problem** shows its whole report before anything leaves your Mac and sends nothing itself: it opens a prefilled GitHub issue or email. Account names, emails, file paths, keys, tokens, and prompts are never in it, and error messages are cleaned of paths, emails, and key-shaped strings before they're included.
+**Settings › About › Report a Problem** previews the report locally. You decide whether to copy it or send an email draft. The GitHub option opens a blank issue. Fixed error categories replace raw messages. The report omits account names, emails, file paths, keys, tokens and prompts.
 
 ## Reporting a vulnerability
 
