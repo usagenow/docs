@@ -15,6 +15,10 @@ Provider and model names keep their original names. [What's New](#whats-new) is 
 
 ## General
 
+### Widget
+
+Choose **Check and Repair** to inspect the latest shared reading and repair UsageNow’s widget. See [widget recovery](/widgets#recovery-after-app-updates) for the separate, optional restart of Notification Center.
+
 ### Open Setup
 
 Reopens the optional [first-run setup](/getting-started#first-run). Updating an existing installation preserves its choices and does not automatically show setup again.
@@ -69,7 +73,7 @@ Choose which services UsageNow displays and monitors.
 
 - **Available** — all [supported providers](/providers). Local tools start on; explicit connections start off. Drag a row, or use **Move Up** / **Move Down**, to set the popover and widget order.
 - **Connect** — Cursor, GitHub Copilot, Perplexity, ElevenLabs, and Z.ai. Use **Check and Save** to verify a key, token, or session before storing it. Cursor and Perplexity also offer isolated **Sign In**. See [Connect a provider](/providers/connections).
-- **API key** — DeepSeek, Kimi, OpenRouter, Ollama Cloud, and global MiniMax M Plan. Keys are also checked before saving. Turning off an explicit-connection provider deletes the credentials you saved in UsageNow, not the service's own sign-in.
+- **API key** — DeepSeek, Kimi, OpenRouter, Ollama Cloud, global MiniMax M Plan and [v0 by Vercel](/providers/v0). Keys are also checked before saving. Turning off an explicit-connection provider deletes the credentials you saved in UsageNow, not the service's own sign-in.
 - **Organization spending** — [OpenAI API](/providers/openai-api) and [Anthropic API](/providers/anthropic-api) require a separate organization key. Their reports show costs in USD.
 - **Experimental** — Cursor, Copilot, Perplexity, Z.ai, and Ollama Cloud use undocumented usage sources. The optional Claude usage-limits setting is experimental too. [JetBrains AI](/providers/jetbrains) reads internal local quota formats and still needs active-subscription validation.
 - **Accounts** — Codex, Claude Code, and explicit connections support **Add Account…**. Each has its own usage and credential where applicable. Cursor and Copilot are no longer Coming soon in 0.8.0.
@@ -77,6 +81,10 @@ Choose which services UsageNow displays and monitors.
 The list scrolls when it's taller than the window.
 
 Widgets can now have their own provider and account selection. Right-click a widget and choose **Edit Widget**; see [Personalize each widget](/widgets#personalize-each-widget).
+
+### Connection health
+
+Open **Connection health** to see when each enabled account last synced successfully. Check the message beside a problem account and use its refresh button to retry that account alone.
 
 ### Accounts
 
@@ -113,6 +121,10 @@ You can also choose a supported **added account**, such as **Codex · Work**. Re
 
 When no usage limit is available, the menu bar shows the icon alone. See [Menu bar display](/menu-bar#menu-bar-display) for how each option is calculated.
 
+### Compact mode
+
+Turn on **Compact mode** to collapse accounts into summary rows in the popover. Click a row to see details.
+
 ### Keyboard shortcut
 
 Opens UsageNow from any app. Click **Record Shortcut**, then press the keys: a letter or other key with at least one of <Kbd>⌃</Kbd>, <Kbd>⌥</Kbd>, or <Kbd>⌘</Kbd>, or a function key on its own. Press <Kbd>Esc</Kbd> to cancel recording, and use the button beside the shortcut to remove it. There's no default.
@@ -124,6 +136,12 @@ The shortcut needs no Accessibility or Input Monitoring permission: macOS tells 
 ## Notifications
 
 Since **1.0.0**, choose warning and critical remaining percentages for each enabled provider, and turn notices about a warned limit's reset on or off independently. Initial thresholds are 20% and 5%. Quiet hours follow this Mac’s time zone and can cross midnight. Warnings and resets in quiet hours are skipped, never saved up for the morning. Stale readings and windows whose reset has passed do not trigger low-limit warnings. Existing notification consent is preserved when upgrading.
+
+### Snooze notifications
+
+With notifications enabled, use the bell in the popover or **Settings › Notifications**. Pause alerts for one hour, until the next local midnight, or until the earliest known upcoming reset across enabled accounts. The reset option requires a known reset time. You can resume early.
+
+The pause covers usage, reset, balance and budget alerts. Readings continue to update. Quiet hours and Privacy Mode still apply when the pause ends.
 
 ### Notify me about limits
 

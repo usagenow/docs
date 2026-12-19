@@ -1,0 +1,28 @@
+---
+title: v0 by Vercel
+description: Check the allowance included in your v0 plan and the next reset with a personal v0 API key.
+---
+
+Available in **UsageNow 1.4.0** as an optional connection. It starts off.
+
+<Callout title="Experimental">
+The integration has automated tests for billing responses. It still needs validation with a live v0 subscription. The information available depends on your plan.
+</Callout>
+
+## Connect
+
+1. Get your [v0 API key](https://v0.app/settings/keys).
+2. Open **Settings › Providers**, enable **v0 by Vercel** and choose **Connect**.
+3. Enter the key and choose **Check and Save**. UsageNow checks the billing response before saving the key in macOS Keychain.
+
+## Read your allowance
+
+UsageNow shows the remaining share of your included plan allowance when the response supplies a usable total and remaining amount in the same units. The reset date appears when v0 provides one. Purchased on-demand credits are separate and excluded from the percentage.
+
+If a reading is missing, check **Settings › Providers › Connection health**. Retry the account there. A rejected key may need replacing. If the plan does not report an allowance, UsageNow cannot calculate a percentage.
+
+## Source and privacy
+
+UsageNow makes a read-only [billing request](https://v0.app/docs/api/platform/reference/user/get-billing) to `GET https://api.v0.dev/v1/user/billing`. It does not open your chats, generate content or import browser sessions. The key stays out of the widget and analytics. Removing the connection deletes the key saved by UsageNow on this Mac.
+
+See [connection checks](/providers/connections) and [quota history](/overview#quota-history).

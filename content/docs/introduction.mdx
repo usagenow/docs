@@ -5,6 +5,14 @@ description: What UsageNow is, why it exists, and what it can show you today.
 
 UsageNow is a native macOS menu bar app for people who build with AI coding tools. It brings reported limits, reset times, and local activity together, without a UsageNow account. [Supported providers](/providers) include Codex, Claude Code, Gemini CLI, Antigravity, Windsurf, Cursor, GitHub Copilot, Perplexity, ElevenLabs, Z.ai, and more.
 
+## New in 1.4.0
+
+- [Quota history](/overview#quota-history) plots each limit’s daily peak over 7 or 30 days. Click an account in the [widget](/widgets) to see its history.
+- [Compact mode](/menu-bar#compact-mode) gives each account a single row. Expand the row for details.
+- [Snooze notifications](/settings#snooze-notifications) for an hour, until tomorrow or until the next reset.
+- Check [connection health](/settings#connection-health), retry one account or [repair a widget](/widgets#recovery-after-app-updates) that shows gray bars.
+- [v0 by Vercel](/providers/v0) tracks your included plan allowance using a v0 API key.
+
 ## New in 1.3.0
 
 - Choose [what each menu bar icon displays](/menu-bar#separate-provider-icons), including both the five-hour and weekly limits.
@@ -97,6 +105,7 @@ A provider is an AI coding tool UsageNow can report on.
 | [Perplexity](/providers/perplexity) | <Badge variant="experimental">Experimental</Badge> Web credits |
 | [ElevenLabs](/providers/elevenlabs) | <Badge variant="available">Available</Badge> Monthly characters, official API |
 | [Z.ai](/providers/zai) | <Badge variant="experimental">Experimental</Badge> Global Coding Plan quota |
+| [v0 by Vercel](/providers/v0) | Experimental · included allowance and reported reset time |
 | [MiniMax](/providers/minimax) | <Badge variant="available">Available</Badge> Global M Plan; live-account validation pending |
 | [JetBrains AI](/providers/jetbrains) | <Badge variant="experimental">Experimental</Badge> Local quota; active-subscription validation pending |
 

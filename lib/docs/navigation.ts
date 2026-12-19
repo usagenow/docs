@@ -59,6 +59,7 @@ export const navigation: NavGroup[] = [
       { title: "ElevenLabs", slug: "providers/elevenlabs" },
       { title: "Z.ai", slug: "providers/zai" },
       { title: "MiniMax", slug: "providers/minimax" },
+      { title: "v0 by Vercel", slug: "providers/v0" },
       { title: "Mistral Vibe", slug: "providers/mistral" },
       { title: "OpenAI API", slug: "providers/openai-api" },
       { title: "Anthropic API", slug: "providers/anthropic-api" },

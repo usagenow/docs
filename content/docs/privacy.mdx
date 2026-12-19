@@ -104,6 +104,12 @@ This optional feature reads Claude Code's existing sign-in, unlike the credentia
 
 See [Claude Code](/providers/claude-code#what-usagenow-does-with-your-sign-in) for the full list of guarantees.
 
+## Quota history and v0
+
+Daily peak usage is kept locally by account and limit for up to 30 days. Removing an account, disabling a provider or replacing a connection clears its saved quota history. This history is excluded from telemetry.
+
+The optional [v0 by Vercel](/providers/v0) connection uses a key you enter. UsageNow stores the checked key in macOS Keychain and sends it only to the v0 billing API at `api.v0.dev`.
+
 ## Widget snapshot
 
 The desktop widget can’t read provider data itself. The UsageNow app writes a small snapshot of display values — usage windows, reset times, plan, most recent model, and today’s token and request counts — to an App Group container on your Mac, and the widget renders only that. The snapshot never includes prompts, code, file paths, or credentials, and it isn’t sent anywhere. See [Widgets](/widgets#how-the-widget-gets-its-data).

@@ -41,6 +41,10 @@ Right-click a widget, choose **Edit Widget**, then select **Providers and accoun
 
 The choices come only from the app's sanitized snapshot. Renaming an account preserves its selection. Removing an account never silently substitutes another one; an unavailable selection remains unavailable until you change it. Disabled providers are excluded even when selected.
 
+## Open an account
+
+Click a row or column to open that account in [Overview](/overview). In a single-account widget, click anywhere. This works in all three sizes and leaves your active account set unchanged. The widget uses the app’s saved readings and never queries providers itself.
+
 ## How the widget gets its data
 
 The widget never reads your provider data itself.
@@ -78,7 +82,7 @@ The widget shows what UsageNow last saw. Its values change when the UsageNow app
 - A fresh reading is saved even if its percentage did not change. Failed requests keep the original timestamp.
 - Countdown text keeps ticking between timeline reloads. The timeline includes upcoming resets and the point when readings become stale; macOS still controls extension scheduling.
 - When a quota window resets, the old percentage becomes **unknown** until the app gets fresh data. A reset does not prove the new window has 100% left.
-- The freshness and countdown fixes from **0.8.0** also apply to personalized widgets in **0.9.0**.
+- A personalized widget can display a different account from the one in your menu bar. Compare the same account and quota window.
 - While UsageNow updates, the app and the widget can briefly be different versions. The widget skips anything from a newer app it doesn't recognize — a provider added in that version, for example — and shows the rest.
 
 ## Widget messages
@@ -94,4 +98,10 @@ See [Troubleshooting](/troubleshooting#widget-shows-old-data) if the widget look
 
 ## Recovery after app updates
 
-Version 1.1.2 improves recovery of existing widgets after an app update and keeps update-time labels moving between refreshes. See [troubleshooting](/troubleshooting#widget-is-stale-or-blank-after-an-app-update) if an older widget still shows stale data or a blank placeholder.
+If you see gray bars or an old reading, keep your widget in place.
+
+1. Open **Settings › General › Widget › Check and Repair** in the installed app. Check the most recent reading. macOS can list a widget even while it displays a placeholder.
+2. Choose **Repair Widget**. UsageNow rewrites the saved snapshot, registers its widget again and requests a redraw. Your account selections, placements and Privacy Mode stay in place. No provider requests are made.
+3. Click the date in the menu bar to check the result. If gray bars remain, you can choose **Restart Notification Center** and confirm. All widgets and notification banners may disappear briefly while macOS restarts the panel.
+
+The restart is a separate action that always asks for confirmation. It never runs automatically during an update or repair. See [troubleshooting](/troubleshooting#widget-is-stale-or-blank-after-an-app-update) for other causes.

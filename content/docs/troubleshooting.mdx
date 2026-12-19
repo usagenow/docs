@@ -7,9 +7,9 @@ Start with a manual refresh: open the popover and press <Kbd>⌘R</Kbd>. Many pr
 
 ## Widget is stale or blank after an app update
 
-Update to **1.1.2**. On the first launch of a new build, the installed app refreshes its widget registration and asks macOS for a fresh timeline. In-app updates also retire the previous UsageNow widget process before replacing the bundle. Your widget placement, selected accounts and provider connections are preserved.
+Compare the same account and limit in both places. The menu bar can show a five-hour limit while the widget shows Weekly. Check **Settings › Providers › Connection health** if the reading is stale in the main app too.
 
-If a widget was already stuck before updating, remove that widget and add it again once. Choose its accounts again if it had a custom selection. Do not delete UsageNow preferences or reconnect providers. Also compare the same quota window: the menu bar may show a more critical window than Weekly.
+In **1.4.0** or later, open **Settings › General › Widget › Check and Repair**, then choose **Repair Widget**. Keep the widget in place. If gray bars persist, you can separately confirm **Restart Notification Center**. This briefly affects the entire panel. See [recovery steps](/widgets#recovery-after-app-updates).
 
 The widget renders the main app's last saved snapshot. macOS controls when it accepts and displays a new timeline, so a widget is not a guaranteed real-time mirror. Its update-time label continues to advance even if the next timeline is delayed.
 
@@ -118,7 +118,7 @@ The widget shows the last snapshot the UsageNow app wrote.
 - Make sure UsageNow is running. The widget can’t refresh providers itself. Turn on [Launch at Login](/settings#general) to keep it running.
 - Open the popover to trigger a refresh.
 - Old values keep their original reading time, with a stale indicator per provider. After a quota reset, the old percentage becomes unknown until a new reading arrives.
-- Upgrade to **0.8.0** for the fixes to provider freshness, unchanged-value timestamps, ticking countdowns, and development/release widget separation.
+- If the app already has fresh data, follow the [widget repair steps](/widgets#recovery-after-app-updates).
 - Right after an update, if the widget shows **Open UsageNow to load usage data.**, open UsageNow once. Widgets from 0.6.0 on read data from a newer app too; earlier ones couldn't.
 
 ## A new connection will not save

@@ -28,7 +28,7 @@ const entryPoints = [
 const facts = [
   { term: "Version", value: release.version },
   { term: "Platform", value: `${release.minimumMacOS} or later` },
-  { term: "Providers", value: "26 providers, including Codex, Claude Code, Mistral Vibe, OpenAI API and Anthropic API" },
+  { term: "Providers", value: "27 providers, including Codex, Claude Code, Mistral Vibe, v0 by Vercel, OpenAI API and Anthropic API" },
   { term: "Surfaces", value: "Menu bar, Overview, widgets, Apple Shortcuts and CLI" },
   { term: "License", value: "MIT" },
 ];
