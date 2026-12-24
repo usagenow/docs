@@ -65,6 +65,8 @@ If you built UsageNow yourself, both controls are off: a build that didn't come 
 
 **Fetch Claude usage limits** shows your current Claude Code subscription limits by asking Anthropic, using your existing Claude Code sign-in. It’s off by default, and it appears only while Claude Code is enabled in the Providers tab.
 
+**Added accounts** lists the extra Claude Code accounts you configured. Each starts with local data only, including accounts set up before 1.4.2. Turn on individual accounts or select **All added accounts**. For each enabled account, UsageNow reads the access token from Keychain and sends it to `api.anthropic.com` to fetch limits.
+
 When limits can’t be fetched, a one-line reason and a **Try Again** button appear under the setting. Read [Claude Code](/providers/claude-code#experimental-usage-limits) before turning this on.
 
 ## Providers
@@ -91,7 +93,7 @@ Open **Connection health** to see when each enabled account last synced successf
 UsageNow reads the account each tool uses by default. If you use more than one — a personal and a work Codex, say — add the others with **Add Account…** under the provider. Each account gets its own section in the popover and its own row in the widget, named after the provider and the account: **Codex · Work**.
 
 - **Name** — your own label, such as Work or Client. UsageNow never reads an account's name or email from the tool, and a [problem report](#report-a-problem) numbers accounts instead of naming them.
-- **Codex and Claude Code** — choose the folder the tool uses for that account: the one `CODEX_HOME` or `CLAUDE_CONFIG_DIR` points to when you run it. UsageNow reads it exactly as it reads `~/.codex` or `~/.claude`. For an added Claude Code account, limits appear when Claude Code records reaching one; the [experimental limits source](/providers/claude-code#experimental-usage-limits) reads only the default account's sign-in.
+- **Codex and Claude Code** — choose the folder the tool uses for that account: the one `CODEX_HOME` or `CLAUDE_CONFIG_DIR` points to when you run it. UsageNow reads it exactly as it reads `~/.codex` or `~/.claude`. To fetch limits for an added Claude Code account, [enable that account separately](/providers/claude-code#more-than-one-account) in General.
 - **Explicit connections** — add the account's key, GitHub token, or Cursor/Perplexity web session, then choose **Check and Add Account**. It is kept only in this Mac's Keychain, sent only to the provider, and deleted when you remove the account or turn the provider off.
 
 Each account's **…** menu has **Rename…**, **Replace Key…** for an API account, and **Remove**. Remove forgets the account and, for an API account, deletes its key. It never touches the tool's own folder. A folder that was moved or deleted is marked **Folder not found** under the account's name.

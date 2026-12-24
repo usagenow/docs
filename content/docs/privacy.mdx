@@ -96,7 +96,7 @@ An update check asks for one file — the update feed — and carries nothing ab
 
 ## Experimental Claude usage limits
 
-This optional feature reads Claude Code's existing sign-in, unlike the credentials you explicitly add for other connections. It’s off by default. When you turn it on, UsageNow reads your existing Claude Code access token from the macOS keychain, keeps it in memory, and sends it only to Anthropic to ask for your usage.
+This feature is off by default. Turning on **Fetch Claude usage limits** enables the default Claude Code sign-in. [Additional accounts](/providers/claude-code#more-than-one-account) require a separate choice, even if you set them up before the update. For each enabled account, UsageNow reads the access token from macOS Keychain, keeps it in memory and sends it only to `api.anthropic.com` to fetch limits.
 
 <Callout type="privacy">
   UsageNow never refreshes, modifies, or stores your Claude Code credentials.

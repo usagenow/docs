@@ -48,7 +48,8 @@ Claude Code does not currently expose subscription limits through a supported lo
 ### Turn it on
 
 1. Make sure Claude Code is enabled in **Settings › Providers**.
-2. Go to **Settings › General** and turn on **Fetch Claude usage limits**.
+2. Go to **Settings › General** and turn on **Fetch Claude usage limits** for the default sign-in.
+3. If you have [additional accounts](#more-than-one-account), choose which ones to enable under **Added accounts**. They stay local-only until you enable them.
 
 Limits then appear in the Claude Code section: usually a 5-hour window and a weekly window, and sometimes a weekly window for a single model family such as Opus.
 
@@ -64,7 +65,7 @@ When the setting is on, UsageNow:
 - receives it through a pipe straight into memory, and extracts only the access token and its expiry time
 - keeps the token in memory only
 - sends it only to `api.anthropic.com`, to request your usage
-- asks for limits at most once every five minutes during automatic refreshes, one request at a time
+- requests limits at most once every five minutes per account during automatic refreshes, with one request at a time for each account
 
 UsageNow never:
 
@@ -105,7 +106,7 @@ When usage limits aren’t available or can't be refreshed, UsageNow says why in
 | **Refresh Claude Code from Terminal to view usage limits.** | The Claude Code sign-in in your keychain is missing, expired, or was rejected. | Launch `claude` in Terminal. Limits return on the next refresh. |
 | **Allow UsageNow to access your Claude Code sign-in in Keychain.** | The sign-in couldn’t be read — for example, access to it was denied. | Choose **Try Again**. If it keeps happening, see [Troubleshooting](/troubleshooting). |
 | **Claude usage limits are temporarily unavailable.** | Anthropic’s usage endpoint didn’t answer, or answered in a way UsageNow doesn’t understand. | Wait and refresh later. Nothing is wrong with your account. |
-| **Usage limits unavailable** | The experimental setting is off. | Optional: turn on **Fetch Claude usage limits**. |
+| **Usage limits unavailable** | Fetching is off for the feature or the account. | Check **Fetch Claude usage limits** and the switch for the specific account. |
 | **Sign in to Claude Code to view usage** | Claude Code is installed, but there’s no sign-in and no local activity. | Sign in to Claude Code and use it once. |
 
 In every case, local token, request, model, and plan information stays visible when it’s available, and limits read earlier stay on screen as stale for a day. Usage limits are the only part that depends on the experimental source.
@@ -114,7 +115,13 @@ In every case, local token, request, model, and plan information stays visible w
 
 If you keep a second Claude Code account in its own folder — running Claude Code with `CLAUDE_CONFIG_DIR` pointing at it — add it in **Settings › Providers › Claude Code › Add Account…** and choose that folder. It appears as its own section, such as **Claude Code · Work**, with the plan, activity, and 30-day history from that folder.
 
-Its limits appear when Claude Code records reaching one in that folder's sessions. The [experimental usage limits](#experimental-usage-limits) source reads only the default account's sign-in, and never another account's. See [Accounts](/settings#accounts).
+By default, UsageNow shows only local activity and limits that Claude Code records reaching in that folder. This also applies to accounts you added before updating to 1.4.2.
+
+To fetch current limits, turn on **Settings › General › Fetch Claude usage limits**. Under **Added accounts**, turn on the account you want. **All added accounts** selects all accounts currently listed. Privacy Mode hides account names and shows only the group switch.
+
+For each account you enable, UsageNow reads the access token for that folder from Keychain and sends it to `api.anthropic.com` to fetch limits. Choose the exact path you use for `CLAUDE_CONFIG_DIR`. Claude Code’s naming convention for these Keychain items is undocumented and may change.
+
+Turning off the main switch pauses access for every account but remembers your selections. Removing an account clears its selection and cached limits. A refresh still in progress cannot restore them. See [Accounts](/settings#accounts).
 
 ## Where UsageNow looks
 
