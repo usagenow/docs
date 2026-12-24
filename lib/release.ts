@@ -6,8 +6,8 @@
  * without rewriting prose. Never mark something available before it is.
  */
 export const release = {
-  version: "1.4.0",
-  sha256: "34e4be54d98ae00e411a77950ce514a19028781ed76bc1042e23b799043aa9bb",
+  version: "1.4.1",
+  sha256: "dc79b3a1825dde3d5f3a561922cc165517b7d09306817bd5a1d5f4b6cc8805f1",
   /** Download from usagenow.com. */
   websiteDownload: { available: true, url: "https://usagenow.com/download/usagenow.dmg" },
   /** GitHub Releases. */
