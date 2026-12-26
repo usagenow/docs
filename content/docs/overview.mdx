@@ -1,6 +1,6 @@
 ---
 title: Overview
-description: Compare local activity for today, seven days, or thirty days across your enabled accounts.
+description: Review activity and quota history by account. Compare limits and export 7 or 30 days of data.
 ---
 
 Open the menu bar popover and choose **Overview**, or use the [Open Overview shortcut](/shortcuts).
@@ -10,6 +10,17 @@ Open the menu bar popover and choose **Overview**, or use the [Open Overview sho
 Use **Today**, **7 days**, or **30 days** in the toolbar. Filter by provider, choose an individual account in the sidebar, or keep **All accounts** selected. The account-set picker follows the same [Work, Personal or custom set](/settings#account-sets) as the popover.
 
 Each account keeps its own card and units. Tokens, requests, credits, characters, reported spending and API-price estimates are not combined into a fictional shared allowance.
+
+## Compare accounts
+
+To [plan your usage](/usage-planning), choose an account set and optionally filter by provider. Select **Compare accounts** in the sidebar. Under **Limit**, choose one window, such as **5-hour** or **Weekly**. Select a model group if the provider reports separate limits.
+
+- **Most remaining** puts the account with the largest percentage left first.
+- **Soonest reset** shows which account will refresh its allowance first.
+
+<Screenshot name="comparison" caption="Five accounts sorted by their remaining share of the five-hour limit." />
+
+A missing, stale or failed reading appears as **No current reading**. A higher percentage does not guarantee more requests across different plans. Select a row to inspect the account and its [usage forecast](/usage-planning#usage-forecast).
 
 ## Compare activity
 
@@ -36,6 +47,26 @@ The provider's current reported balance and daily/monthly spending remain separa
 **Reported spend** is the amount a provider explicitly reports. **API price estimate** is what local token activity would cost at published API prices; a subscription does not charge this amount. Missing model prices can make an estimate partial.
 
 [Balance and budget alerts](/settings#balance-and-budgets) use reported counters, never token-based estimates. See [Menu Bar](/menu-bar) for current quota windows and resets.
+
+## Export CSV
+
+Save history from the Overview toolbar.
+
+1. Choose your account set and provider. Select an individual account in the sidebar for a single-account report, or choose **All accounts** for the current selection.
+2. Open **Export CSV** and choose **7 days** or **30 days**. The export menu sets its own period, even when Overview shows **Today**.
+3. Choose a destination in the macOS save dialog.
+
+The CSV includes the date, time zone, provider and account label. Filter the `record` column before adding up a metric.
+
+| Record | Date basis | What the row represents |
+| --- | --- | --- |
+| `activity` | Mac time zone | Daily tokens, requests or credits. `estimated_api_usd` uses API prices. A false `estimate_complete` means the estimate is partial. |
+| `quota_peak` | Mac time zone | Highest percentage used that day for one limit and optional model scope, in `peak_used_percent`. |
+| `reported_cost` | UTC | Daily organization costs reported by the provider, in `reported_usd`. |
+
+Blank cells indicate unavailable or inapplicable values. Keep estimates and reported amounts separate. Adding daily peak percentages together does not tell you how much quota you consumed.
+
+If you see **No history to export for this selection**, try a longer period or another account. A current balance alone has no daily history to export. **Export CSV** is disabled when the selection is empty or [Privacy Mode](/settings#privacy-mode) is on. Check [account labels in saved files](/privacy#csv-files) before sharing.
 
 ## Privacy
 

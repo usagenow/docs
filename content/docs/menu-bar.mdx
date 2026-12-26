@@ -126,7 +126,9 @@ Providers decide which windows exist, and that depends on your plan and can chan
 
 ## Quota pace
 
-Version 0.9.0 adds a local chart and a clearly labelled consumption estimate for the most critical supported quota window. It needs at least **three fresh observations spanning 15 minutes**; cached repeats are not new samples. This estimate uses quota percentages, never local token counts, and is not a provider's promise or billing forecast.
+Each supported limit and model group has its own [forecast](/usage-planning). A weekly limit can also show a [daily allowance](/usage-planning#daily-allowance) while a five-hour limit is running low.
+
+A forecast needs at least **three fresh observations spanning 15 minutes**. Cached repeats do not count. The estimate uses reported quota percentages. It cannot tell you how much a subscription will cost.
 
 Stale readings, resets, a decrease in reported usage, gaps over 35 minutes, or unknown window lengths prevent a forecast. Monthly or generic allowances without a known duration do not get an inferred timeline. New data may take time to build a useful trend after updating.
 

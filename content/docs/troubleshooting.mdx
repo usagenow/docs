@@ -5,6 +5,12 @@ description: Fixes for the most common problems with providers, usage limits, th
 
 Start with a manual refresh: open the popover and press <Kbd>⌘R</Kbd>. Many problems clear up once UsageNow asks providers for fresh data.
 
+## Missing notification banners
+
+Check **System Settings › Notifications › UsageNow** on your Mac. Allow notifications and check that **Desktop** is selected. Look in Notification Center for a delivered alert. Focus or screen sharing can hide the banner even when the alert arrived. Try again after screen sharing ends to keep other notifications private.
+
+For [Smart alerts](/settings#smart-alerts), check the forecast for the same account and limit. If the limit resets before it would run out, UsageNow stays quiet. Check your provider rules, snooze, quiet hours and Privacy Mode. An alert already shown for this window will not repeat on every refresh.
+
 ## Widget is stale or blank after an app update
 
 Compare the same account and limit in both places. The menu bar can show a five-hour limit while the widget shows Weekly. Check **Settings › Providers › Connection health** if the reading is stale in the main app too.
@@ -137,6 +143,7 @@ See [Connect a provider](/providers/connections). Never include a key, token, co
 
 ## Widget does not appear
 
+- In **System Settings › Desktop & Dock › Widgets**, enable **On Desktop**. Stage Manager has a separate setting. For [planning widgets](/widgets#planning-widgets), search the gallery for **Daily allowance** or **Upcoming resets** if the usual UsageNow widget is the only one you see.
 - If you built UsageNow yourself without a signing team, the widget shows only **Open UsageNow to load usage data.** See [Enable the widget in a local build](/installation#enable-the-widget-in-a-local-build).
 - Open UsageNow at least once, then look for UsageNow in **Edit Widgets**.
 - If the widget shows **No providers enabled**, turn on a provider in **Settings › Providers**.

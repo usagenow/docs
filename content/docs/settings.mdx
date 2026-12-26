@@ -143,7 +143,7 @@ Since **1.0.0**, choose warning and critical remaining percentages for each enab
 
 With notifications enabled, use the bell in the popover or **Settings › Notifications**. Pause alerts for one hour, until the next local midnight, or until the earliest known upcoming reset across enabled accounts. The reset option requires a known reset time. You can resume early.
 
-The pause covers usage, reset, balance and budget alerts. Readings continue to update. Quiet hours and Privacy Mode still apply when the pause ends.
+The pause covers usage, reset, balance and budget alerts, including Smart alerts. Readings continue to update. Quiet hours and Privacy Mode still apply when the pause ends.
 
 ### Notify me about limits
 
@@ -157,6 +157,16 @@ A limit first seen below both thresholds gets one notification, not two. A limit
 The first time you turn it on, macOS asks whether UsageNow may show notifications. If notifications are off for UsageNow in System Settings, the tab says so and offers **Open Notification Settings…**.
 
 Limits are checked when UsageNow refreshes, so a warning can arrive up to one [refresh interval](#refresh-interval) late. The reset notification is scheduled with macOS when the warning goes out, so it arrives on time even if UsageNow isn't running then. Notifications are local to this Mac; nothing is sent anywhere.
+
+### Smart alerts
+
+To get alerts about a [usage forecast](/usage-planning), turn on **Settings › Notifications › Notify me about limits**, then enable **Smart alerts**. Both options start off. Allow notifications from UsageNow in macOS and check that notices are enabled for the provider.
+
+A fresh [forecast](/usage-planning#usage-forecast) can trigger one warning per account and limit if you may run out **within the next hour and before the limit resets**. With 90 minutes to reset and only 30 minutes of quota at your recent pace, you get a warning. If that limit resets in 20 minutes, the same pace triggers no forecast warning.
+
+Forecasts are checked when new data arrives. Repeated readings do not repeat the warning for that window. If a percentage threshold is crossed at the same time, the two warnings share a notification. Your existing threshold and reset settings still apply.
+
+[Snooze](#snooze-notifications), quiet hours and [Privacy Mode](#privacy-mode) apply. A warning skipped during quiet hours is not replayed later. See [missing banners](/troubleshooting#missing-notification-banners) if macOS recorded the alert but you never saw it.
 
 ### Balance and budgets
 

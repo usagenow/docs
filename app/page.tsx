@@ -45,6 +45,10 @@ export default function HomePage() {
             Get started
             <ArrowRightIcon width={15} height={15} />
           </Link>
+          <Link href="/usage-planning" className="button" data-variant="secondary">
+            New in 1.5.0
+            <ArrowRightIcon width={15} height={15} />
+          </Link>
           <a href={site.links.repository} className="button" data-variant="secondary">
             <GitHubIcon width={15} height={15} />
             View on GitHub

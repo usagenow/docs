@@ -28,6 +28,7 @@ export const navigation: NavGroup[] = [
     title: "Usage",
     items: [
       { title: "Menu Bar", slug: "menu-bar" },
+      { title: "Usage planning", slug: "usage-planning" },
       { title: "Overview", slug: "overview" },
       { title: "Widgets", slug: "widgets" },
       { title: "Settings", slug: "settings" },

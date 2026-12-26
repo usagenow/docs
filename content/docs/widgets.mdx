@@ -1,11 +1,29 @@
 ---
 title: Widgets
-description: Personal small, medium, and large macOS widgets, with independent provider and account selections.
+description: Choose accounts for desktop widgets and follow daily allowances or upcoming resets.
 ---
 
 UsageNow includes native macOS widgets, built with WidgetKit, that you can place on your desktop.
 
+## Planning widgets
+
+Two [usage planning](/usage-planning) widgets are available alongside the original **UsageNow** widget. Each comes in **Small**, **Medium** and **Large**, with room for one, two or up to five planning rows respectively. One account can contribute several limits.
+
+### Daily allowance
+
+See how much of a multi-day limit you can use each day until it resets. A fresh percentage and a known future reset are required. If the weekly limit has 42% left and resets in three days, the [daily allowance](/usage-planning#daily-allowance) is 14% of the full limit.
+
+<Screenshot name="allowance" caption="The medium widget shows a separate daily allowance for each weekly limit." />
+
+### Upcoming resets
+
+See the next reset first across the accounts selected for this widget. A future reset time can still appear after the percentage has gone stale. Once a reset passes, its old reading drops out.
+
+<Screenshot name="resets" caption="Click the small widget to open the account with the nearest reset. In larger sizes, choose a row." />
+
 ## Sizes
+
+The original **UsageNow** widget shows current usage and activity. Choose the amount of detail you want on your desktop.
 
 ### Small
 
@@ -30,14 +48,14 @@ An account you [added](/settings#accounts) appears as its own row, named after t
 ## Add the widget
 
 1. Right-click an empty area of your desktop and choose **Edit Widgets**.
-2. Search for **UsageNow**.
-3. Choose Small, Medium, or Large and drag it onto your desktop.
+2. Select **UsageNow** in the gallery. You can also search for **Daily allowance** or **Upcoming resets** by name.
+3. Drag the size you want onto your desktop and select **Done**.
 
-Open UsageNow at least once first, so the widget has data to show.
+Open UsageNow at least once so it can provide data. If the widget only appears in Notification Center, check **System Settings › Desktop & Dock › Widgets › On Desktop**.
 
 ## Personalize each widget
 
-Right-click a widget, choose **Edit Widget**, then select **Providers and accounts**. Each widget has its own selection: keep work accounts in one widget and personal accounts in another, for example. Leave the selection empty to follow UsageNow automatically. In 1.1.0 this also follows the active Work, Personal or custom account set.
+Right-click a widget, choose **Edit Widget**, then select **Providers and accounts**. Each widget has its own selection: keep work accounts in one widget and personal accounts in another, for example. Leave the selection empty to follow UsageNow automatically. This also follows the active Work, Personal or custom account set.
 
 The choices come only from the app's sanitized snapshot. Renaming an account preserves its selection. Removing an account never silently substitutes another one; an unavailable selection remains unavailable until you change it. Disabled providers are excluded even when selected.
 

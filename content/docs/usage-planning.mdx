@@ -1,0 +1,50 @@
+---
+title: Usage planning
+description: Read a separate forecast for each limit, calculate a daily allowance and choose when to switch accounts in UsageNow.
+---
+
+<Callout type="info" title="Available in UsageNow 1.5.0">
+  If you are running an earlier version, choose **Settings › General › Check Now** or [download the latest release](/installation#download).
+</Callout>
+
+You can have enough quota for the week and still hit your five-hour limit before lunch. Open a provider in the menu bar or [Overview](/overview) and read the forecast beside each limit.
+
+<Screenshot name="forecast" caption="The five-hour limit could run out in 30 minutes. The weekly limit is likely to last until its reset." />
+
+## Usage forecast
+
+UsageNow measures how quickly the **used percentage** has changed on this Mac. Each account, limit and model group has its own history. A new five-hour window starts a new trend for that window. The weekly history can continue.
+
+- **May run out in 30m** means that at your recent pace you could use the rest of this limit in 30 minutes, before the provider resets it.
+- **Likely to last until reset** means the current pace leaves enough time to reach the reset.
+
+A forecast uses at least **three distinct readings over 15 minutes or more**. For example, a rise from 50% to 70% used over 20 minutes is one percentage point per minute. With 30% left, that gives about 30 minutes. Slowing down changes the next estimate.
+
+## Daily allowance
+
+**Daily allowance** shows how much of the full limit you can use each day if you spread the remaining quota evenly until reset.
+
+| Remaining | Time until reset | Allowance per day |
+| --- | --- | --- |
+| 42% | 3 days | 14% |
+| 27% | 3 days | 9% |
+| 12% | 8 hours | 12% |
+
+A day means 24 hours. UsageNow divides the remaining percentage by the days left, including fractions. In the last 24 hours it caps the result at what remains. Changing **Show limits as** to **Used** leaves this calculation unchanged.
+
+A fresh weekly, monthly or supported custom multi-day limit with a known reset can show an allowance immediately. It does not need 15 minutes of history. This is a suggestion for pacing your work. Your provider still controls the limit and reset.
+
+## When a forecast is missing
+
+1. Check the same account and limit in the [menu bar](/menu-bar#usage-windows). You need a percentage and a future reset. Local token counts and API charges cannot supply them.
+2. Allow enough time for a trend. Reopening a cached result adds no observation. A reset, a drop in reported usage or more than 35 minutes between samples breaks the trend.
+3. Refresh a failed reading or one older than 10 minutes. The estimate returns once the app has enough usable data.
+
+Forecasts support five-hour, weekly and fixed custom windows of up to 31 days. A calendar month can show a daily allowance even when its exact duration is unknown and there is no pace forecast.
+
+## Act on a forecast
+
+- Turn on [Smart alerts](/settings#smart-alerts) to hear when a limit may run out within an hour.
+- [Compare accounts](/overview#compare-accounts) to find the account with the most left or the earliest reset.
+- Put [Daily allowance or Upcoming resets](/widgets#planning-widgets) on your desktop.
+- [Export CSV](/overview#export-csv) to review recorded activity, daily peaks and reported costs for the last 7 or 30 days.
