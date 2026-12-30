@@ -65,7 +65,7 @@ UsageNow reads only what it needs to show your usage, and only for [providers yo
 
 For an [account you added](/settings#accounts), the same is read from the folder you chose. Its name is the label you typed; UsageNow never reads an account's own name or email.
 
-Lines in session files that hold conversation content are skipped. Nothing read from them is stored beyond in-memory totals, including the [30-day history](/menu-bar#last-30-days), which is computed from the tools' own files each time and never saved by UsageNow.
+UsageNow skips conversation content. It reads the fields needed to calculate activity and can retain [daily totals](#activity-archive) on your Mac. It does not save copies of your sessions.
 
 Quota pace keeps a bounded local history of quota observations, separate from session activity. It contains no credentials, account labels, prompts, or paths, is never sent to telemetry or widgets, and is removed for providers or accounts no longer being tracked.
 
@@ -109,6 +109,12 @@ This feature is off by default. Turning on **Fetch Claude usage limits** enables
 </Callout>
 
 See [Claude Code](/providers/claude-code#what-usagenow-does-with-your-sign-in) for the full list of guarantees.
+
+## Activity archive
+
+The [usage heatmap](/overview#usage-heatmap) uses up to 90 days of daily token, request and credit totals per account on this Mac. The archive contains no prompts, responses, source code or credentials. UsageNow excludes it from telemetry and the widget snapshot. Privacy Mode hides credit amounts on screen.
+
+Removing an account, disabling its provider or replacing a connection clears that connection’s saved activity. Local tools can supply existing history again when reconnected.
 
 ## Quota history and v0
 

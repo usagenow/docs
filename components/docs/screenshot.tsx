@@ -1,9 +1,15 @@
 import Image from "next/image";
 
-type ScreenshotName = "popover" | "forecast" | "comparison" | "allowance" | "resets";
+type ScreenshotName = "heatmap" | "popover" | "forecast" | "comparison" | "allowance" | "resets";
 
 /** Real captures of the app. Files are @2x; `width`/`height` are the display size in points. */
 const screenshots: Record<ScreenshotName, { src: string; width: number; height: number; alt: string }> = {
+  heatmap: {
+    src: "/screenshots/heatmap.png",
+    width: 510,
+    height: 243,
+    alt: "A 90-day token heatmap. Blue cells show activity, gray cells show zero and outlined cells have no data. The selected day has 60,082 tokens.",
+  },
   forecast: {
     src: "/screenshots/forecast.png",
     width: 340,

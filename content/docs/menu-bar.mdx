@@ -11,7 +11,7 @@ By default, the menu bar item shows only the UsageNow symbol. It can also show o
 
 ### Separate provider icons
 
-In **Settings › Menu Bar › Menu bar icons**, choose **Provider icons**. Select up to four enabled accounts and reorder them with the arrows. In 1.3.0 you can choose a display for each account independently.
+In **Settings › Menu Bar › Menu bar icons**, choose **Provider icons**. Select up to four enabled accounts and reorder them with the arrows. You can choose a display for each account independently.
 
 | Display | What appears next to the icon |
 | --- | --- |
@@ -27,6 +27,14 @@ Percentages follow your **Remaining** or **Used** preference. A dash means the r
 Clicking an icon opens that account first in the shared popover. Settings, Overview and the global shortcut remain available. A clock marks cached stale data; after a window resets, its old percentage becomes unknown.
 
 The active account set filters these selections. If no selected source is available in that set, the UsageNow icon returns. Switching back to **UsageNow icon** restores the original single-item display. All items share the existing store and refresh scheduler.
+
+### Icon size and low-quota indicator
+
+Open **Settings › Menu Bar**. The **Example** row uses sample numbers so you can try 13, 15 or 17 pt without waiting for your next refresh. The default is 15 pt.
+
+Enable **Highlight 15% or less remaining** to add a downward arrow and a highlight when a fresh reading reaches that threshold. With **5h + weekly**, either limit can trigger it. The threshold always uses the amount left, even if you display usage instead. Stale values and **Icon only** do not trigger it.
+
+**Reset style** restores the default size and turns the highlight off. Your account selections, order and display modes stay in place.
 
 ## The popover
 
@@ -167,7 +175,7 @@ Hover a bar to see that day's numbers in place of the month's. Today's bar is th
 
 Each tool is charted in its own unit: tokens for Codex, Claude Code, Gemini CLI, OpenCode, Qwen Code, Cline, and Grok Build; credits for Kiro and Qoder; requests for Warp, which keeps its credits per conversation rather than per day. A **+** after the cost means some models had no published price, the same as **partial** for today.
 
-Days follow your Mac's calendar and time zone, so a day with a clock change is still one bar. The history comes from the same local files as today's numbers — nothing is stored beyond what the tools themselves keep — so a tool that deletes old sessions (Claude Code keeps 30 days by default) shows only what's still there.
+Days follow your Mac's calendar and time zone. A day with a clock change still has one bar. To explore a longer period, open the [usage heatmap](/overview#usage-heatmap) in Overview. UsageNow saves up to 90 days of daily activity totals locally.
 
 To keep the popover short with many providers, turn the charts off in **Settings › General › Show the last 30 days**.
 

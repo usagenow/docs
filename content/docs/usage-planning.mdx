@@ -3,7 +3,7 @@ title: Usage planning
 description: Read a separate forecast for each limit, calculate a daily allowance and choose when to switch accounts in UsageNow.
 ---
 
-<Callout type="info" title="Available in UsageNow 1.5.0">
+<Callout type="info" title="Available since UsageNow 1.5.0">
   If you are running an earlier version, choose **Settings › General › Check Now** or [download the latest release](/installation#download).
 </Callout>
 
@@ -19,6 +19,8 @@ UsageNow measures how quickly the **used percentage** has changed on this Mac. E
 - **Likely to last until reset** means the current pace leaves enough time to reach the reset.
 
 A forecast uses at least **three distinct readings over 15 minutes or more**. For example, a rise from 50% to 70% used over 20 minutes is one percentage point per minute. With 30% left, that gives about 30 minutes. Slowing down changes the next estimate.
+
+Starting in 1.6.0, forecasts favor the last 30 minutes. If readings are sparse, UsageNow can reach farther back to get enough observations. A single jump needs a second increase before UsageNow projects a depletion time. If the latest readings stay flat for at least 15 minutes after a change, the forecast can switch to **Likely to last until reset**.
 
 ## Daily allowance
 

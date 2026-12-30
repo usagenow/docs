@@ -84,9 +84,17 @@ The list scrolls when it's taller than the window.
 
 Widgets can now have their own provider and account selection. Right-click a widget and choose **Edit Widget**; see [Personalize each widget](/widgets#personalize-each-widget).
 
+### Find and pin providers
+
+Use **Search providers** with a name such as Claude or Codex. Combine it with **All**, **Enabled**, **Pinned** or **Needs attention**. The last filter shows providers with an enabled connection that needs action. Choose **Reset filters** if nothing matches.
+
+Click the pin beside a provider to move it to the top of the list and the popover. Click it again to unpin it. Pins keep the order within each group and respect the active account set. Pinning does not enable a connection, assign a [menu bar icon](/menu-bar#separate-provider-icons) or change a widget’s selection.
+
 ### Connection health
 
-Open **Connection health** to see when each enabled account last synced successfully. Check the message beside a problem account and use its refresh button to retry that account alone.
+Open **Connection health** to see the last successful sync for each enabled account and a suggested next step. Local activity can still be available when a service cannot report its limits.
+
+Use the refresh button on one row to retry just that account. If the service asks you to wait, let the retry interval finish first. **Report a Problem…** opens a [report for review](#report-a-problem). Opening it sends nothing.
 
 ### Accounts
 
@@ -122,6 +130,8 @@ In **UsageNow icon** mode, **Display** chooses what appears next to the symbol i
 You can also choose a supported **added account**, such as **Codex · Work**. Removing the selected account falls back to that provider's first account.
 
 When no usage limit is available, the menu bar shows the icon alone. See [Menu bar display](/menu-bar#menu-bar-display) for how each option is calculated.
+
+Use **Icon size** to preview 13, 15 or 17 pt. Turn on **Highlight 15% or less remaining** for a [low-quota indicator](/menu-bar#icon-size-and-low-quota-indicator). **Reset style** restores 15 pt and turns off the highlight while keeping your accounts and display choices.
 
 ### Compact mode
 

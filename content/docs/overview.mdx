@@ -1,6 +1,6 @@
 ---
 title: Overview
-description: Review activity and quota history by account. Compare limits and export 7 or 30 days of data.
+description: Explore 30 or 90 days of activity per account. Compare limits, check quota history and export 7 or 30 days of data.
 ---
 
 Open the menu bar popover and choose **Overview**, or use the [Open Overview shortcut](/shortcuts).
@@ -26,7 +26,23 @@ A missing, stale or failed reading appears as **No current reading**. A higher p
 
 Choose **7 days** to compare the seven calendar days ending today with the preceding seven. Today can still be in progress. A percentage change appears only when both weeks have complete readings and the earlier total is above zero.
 
-The daily average uses days with recorded values. The busiest day and top model follow the selected period when that information is available. Choose **30 days** to explore individual dates in the activity calendar.
+The daily average uses days with recorded values. The busiest day and top model follow the selected period when that information is available.
+
+## Usage heatmap
+
+Choose an individual account in **Overview**. In **Usage heatmap**, select **30 days** or **90 days**. This control changes only the map. The toolbar comparison and [CSV export](#export-csv) keep their own periods.
+
+Choose **Tokens**, **Requests** or **Credits** when available. The provider determines which metrics you can see. Hover over a cell to read its date and total. With the grid focused, use the up and down arrows to move a day or the left and right arrows to move a week.
+
+<Screenshot name="heatmap" caption="December 30 has 60,082 tokens. The outlined days have no reading." />
+
+- Darker blue indicates more activity for that metric in the selected period.
+- A solid gray cell means the recorded count was zero.
+- An outlined cell means the account has no reading for that date. A new connection may show only part of the period.
+
+UsageNow starts with the history the provider can supply. It saves daily totals on this Mac for up to 90 days and fills in later dates as readings arrive. Days follow the local calendar. An account that reports only subscription limits may have no activity to plot. **Privacy Mode** hides credit amounts.
+
+Disabling the provider, deleting an account or replacing its connection clears the corresponding [activity archive](/privacy#activity-archive). Reconnecting a local tool can restore the days still present in its session files.
 
 ## Quota history
 
@@ -36,7 +52,7 @@ Recording starts with a fresh reading on this Mac. A gap means UsageNow has no r
 
 ## Local history
 
-History and model totals reuse the session data already read on this Mac. Other devices are not included. Missing or deleted sessions leave incomplete history; UsageNow does not reconstruct it or turn unknown activity into zero.
+For local tools, UsageNow reads session activity on this Mac. Missing sessions can leave gaps. The heatmap can retain daily totals that were already recorded, even if the underlying session files change.
 
 [OpenAI API](/providers/openai-api) and [Anthropic API](/providers/anthropic-api) provide daily organization spend in USD for the selected period. Reports use UTC. The local activity calendar follows your Mac’s time zone, so dates can differ near midnight.
 

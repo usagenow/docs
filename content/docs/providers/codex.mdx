@@ -39,7 +39,7 @@ UsageNow reads structured metadata from Codex’s local session files to show:
 - **most recent model**
 - **activity by model** — see [Models today](/menu-bar#models-today)
 
-Only token counts, model identifiers, timestamps, and rate-limit fields are read. Lines that hold conversation content are skipped without being decoded, and nothing is stored beyond in-memory totals.
+UsageNow reads token counts, model identifiers, timestamps and rate-limit fields. It skips conversation content. It can save [daily activity totals](/privacy#activity-archive) on this Mac for up to 90 days.
 
 <Callout type="info" title="Local activity isn’t quota">
   Local token activity is not the same as subscription quota consumption. It covers only what Codex recorded on this Mac, and Codex may weigh usage differently.
